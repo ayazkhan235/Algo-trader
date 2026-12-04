@@ -1,6 +1,7 @@
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ^SG30"}}}
 $^SG30: No data found, symbol may be delisted
-Global market: NEUTRAL (avg +0.14%, India VIX 16.095)
+[macro] FII/DII fetch failed: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/fiidiiTradeReact
+Global market: NEUTRAL (avg -0.46%, India VIX 15.5)
 Loading nifty50 universe...
 [universe] Loaded 50 symbols for 'nifty50'
 Fetching data for 50 stocks...
@@ -38,12 +39,13 @@ Computing fundamentals for 21 halal stocks...
 ││ HCLTECH │ WATCH │ ││ │ │  │  ││ Technology   │ Strong ROE of 24.6% —        │
 ││         │       │ ││ │ │  │  ││              │ efficient cap                │
 ╰┴─────────┴───────┴─┴┴─┴─┴──┴──┴┴──────────────┴──────────────────────────────╯
-[report] CSV exported → output/signals_2026-12-03.csv
+[report] CSV exported → output/signals_2026-12-04.csv
 Checking news for 7 stocks...
-[paper] SKIP EICHERMOT.NS — ₹8,100 > slice ₹3,500
-[paper] SKIP BAJAJ-AUTO.NS — ₹10,293 > slice ₹3,500
+[paper] SKIP EICHERMOT.NS — ₹8,086 > slice ₹3,500
+[paper] SKIP BAJAJ-AUTO.NS — ₹10,065 > slice ₹3,500
 [gsheets] Synced to https://docs.google.com/spreadsheets/d/1SdSWMOdyG-hSD940ZYLTk-fb5IsVGAIvodWgVIku5Dg
 Google Sheet updated: 
 https://docs.google.com/spreadsheets/d/1SdSWMOdyG-hSD940ZYLTk-fb5IsVGAIvodWgVIku
 5Dg
+[macro] FII/DII fetch failed: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/fiidiiTradeReact
 [email] Failed to send daily digest: ('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})
