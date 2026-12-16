@@ -1,6 +1,6 @@
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ^SG30"}}}
 $^SG30: No data found, symbol may be delisted
-Global market: BEARISH (avg -0.85%, India VIX 14.245)
+Global market: NEUTRAL (avg +0.06%, India VIX 14.5775)
 Loading nifty50 universe...
 [universe] Loaded 50 symbols for 'nifty50'
 Fetching data for 50 stocks...
@@ -11,7 +11,7 @@ Running halal screen...
 Computing fundamentals for 21 halal stocks...
 
 ═══ NSE HALAL ALGO TRADER ═══
-  Universe: 50 stocks  →  Halal: 21  →  Quality gates: 8  →  Signals: 6
+  Universe: 50 stocks  →  Halal: 21  →  Quality gates: 9  →  Signals: 6
 
                                   Buy Signals                                   
 ╭┬─────────┬───────┬─┬┬─┬─┬──┬──┬┬──────────────┬──────────────────────────────╮
@@ -20,24 +20,24 @@ Computing fundamentals for 21 halal stocks...
 ││ COALIN… │ STRO… │ ││ │ │  │  ││ Energy       │ Strong ROE of 28.3% —        │
 ││         │ BUY   │ ││ │ │  │  ││              │ efficient cap                │
 ├┼─────────┼───────┼─┼┼─┼─┼──┼──┼┼──────────────┼──────────────────────────────┤
-││ EICHER… │ BUY   │ ││ │ │  │  ││ Consumer     │ Strong ROE of 24.9% —        │
-││         │       │ ││ │ │  │  ││ Cyclical     │ efficient cap                │
-├┼─────────┼───────┼─┼┼─┼─┼──┼──┼┼──────────────┼──────────────────────────────┤
 ││ INFY    │ BUY   │ ││ │ │  │  ││ Technology   │ Strong ROE of 30.0% —        │
 ││         │       │ ││ │ │  │  ││              │ efficient cap                │
+├┼─────────┼───────┼─┼┼─┼─┼──┼──┼┼──────────────┼──────────────────────────────┤
+││ EICHER… │ BUY   │ ││ │ │  │  ││ Consumer     │ Strong ROE of 24.9% —        │
+││         │       │ ││ │ │  │  ││ Cyclical     │ efficient cap                │
 ├┼─────────┼───────┼─┼┼─┼─┼──┼──┼┼──────────────┼──────────────────────────────┤
 ││ BAJAJ-… │ WATCH │ ││ │ │  │  ││ Consumer     │ Strong ROE of 35.6% —        │
 ││         │       │ ││ │ │  │  ││ Cyclical     │ efficient cap                │
 ├┼─────────┼───────┼─┼┼─┼─┼──┼──┼┼──────────────┼──────────────────────────────┤
-││ LT      │ WATCH │ ││ │ │  │  ││ Industrials  │ High FCF yield of 6.1% —     │
-││         │       │ ││ │ │  │  ││              │ strong cas                   │
-├┼─────────┼───────┼─┼┼─┼─┼──┼──┼┼──────────────┼──────────────────────────────┤
 ││ TECHM   │ WATCH │ ││ │ │  │  ││ Technology   │ Earnings backed by real cash │
 ││         │       │ ││ │ │  │  ││              │ (conve                       │
+├┼─────────┼───────┼─┼┼─┼─┼──┼──┼┼──────────────┼──────────────────────────────┤
+││ LT      │ WATCH │ ││ │ │  │  ││ Industrials  │ High FCF yield of 6.0% —     │
+││         │       │ ││ │ │  │  ││              │ strong cas                   │
 ╰┴─────────┴───────┴─┴┴─┴─┴──┴──┴┴──────────────┴──────────────────────────────╯
 [report] CSV exported → output/signals_2026-12-16.csv
 Checking news for 6 stocks...
-[paper] SKIP EICHERMOT.NS — ₹8,460 > slice ₹7,000
+[paper] SKIP EICHERMOT.NS — ₹8,430 > slice ₹7,000
 [gsheets] Synced to https://docs.google.com/spreadsheets/d/1SdSWMOdyG-hSD940ZYLTk-fb5IsVGAIvodWgVIku5Dg
 Google Sheet updated: 
 https://docs.google.com/spreadsheets/d/1SdSWMOdyG-hSD940ZYLTk-fb5IsVGAIvodWgVIku
