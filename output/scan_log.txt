@@ -1,6 +1,6 @@
 $^SG30: No data found, symbol may be delisted
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ^SG30"}}}
-Global market: BULLISH (avg +0.75%, India VIX 12.655)
+Global market: NEUTRAL (avg +0.41%, India VIX 12.655)
 Loading nifty50 universe...
 [universe] Loaded 50 symbols for 'nifty50'
 Fetching data for 50 stocks...
@@ -41,7 +41,7 @@ Computing fundamentals for 21 halal stocks...
 ││ MARUTI  │ WATCH │ ││ │ │  │  ││ Consumer     │ Revenue grew 15.7% CAGR over │
 ││         │       │ ││ │ │  │  ││ Cyclical     │ 3 year                       │
 ╰┴─────────┴───────┴─┴┴─┴─┴──┴──┴┴──────────────┴──────────────────────────────╯
-[report] CSV exported → output/signals_2026-12-24.csv
+[report] CSV exported → output/signals_2026-12-25.csv
 Checking news for 7 stocks...
 [paper] SKIP EICHERMOT.NS — ₹8,335 > slice ₹3,500
 [paper] SKIP BAJAJ-AUTO.NS — ₹10,385 > slice ₹3,500
