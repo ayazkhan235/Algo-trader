@@ -4,7 +4,7 @@ $CL=F: possibly delisted; no price data found  (period=2d)
 $BZ=F: possibly delisted; no price data found  (period=2d)
 $GC=F: possibly delisted; no price data found  (period=2d)
 $SI=F: possibly delisted; no price data found  (period=2d)
-Global market: NEUTRAL (avg -0.39%, India VIX 13.3875)
+Global market: NEUTRAL (avg -0.40%, India VIX 13.365)
 Loading nifty50 universe...
 [universe] Loaded 50 symbols for 'nifty50'
 Fetching data for 50 stocks...
@@ -15,7 +15,7 @@ Running halal screen...
 Computing fundamentals for 21 halal stocks...
 
 ═══ NSE HALAL ALGO TRADER ═══
-  Universe: 50 stocks  →  Halal: 21  →  Quality gates: 10  →  Signals: 8
+  Universe: 50 stocks  →  Halal: 21  →  Quality gates: 9  →  Signals: 7
 
                                   Buy Signals                                   
 ╭┬─────────┬───────┬─┬┬─┬─┬──┬──┬┬──────────────┬──────────────────────────────╮
@@ -23,9 +23,6 @@ Computing fundamentals for 21 halal stocks...
 ├┼─────────┼───────┼─┼┼─┼─┼──┼──┼┼──────────────┼──────────────────────────────┤
 ││ COALIN… │ STRO… │ ││ │ │  │  ││ Energy       │ Strong ROE of 28.3% —        │
 ││         │ BUY   │ ││ │ │  │  ││              │ efficient cap                │
-├┼─────────┼───────┼─┼┼─┼─┼──┼──┼┼──────────────┼──────────────────────────────┤
-││ EICHER… │ BUY   │ ││ │ │  │  ││ Consumer     │ Strong ROE of 24.9% —        │
-││         │       │ ││ │ │  │  ││ Cyclical     │ efficient cap                │
 ├┼─────────┼───────┼─┼┼─┼─┼──┼──┼┼──────────────┼──────────────────────────────┤
 ││ INFY    │ BUY   │ ││ │ │  │  ││ Technology   │ Strong ROE of 30.0% —        │
 ││         │       │ ││ │ │  │  ││              │ efficient cap                │
@@ -45,10 +42,9 @@ Computing fundamentals for 21 halal stocks...
 ││ MARUTI  │ WATCH │ ││ │ │  │  ││ Consumer     │ Revenue grew 15.7% CAGR over │
 ││         │       │ ││ │ │  │  ││ Cyclical     │ 3 year                       │
 ╰┴─────────┴───────┴─┴┴─┴─┴──┴──┴┴──────────────┴──────────────────────────────╯
-[report] CSV exported → output/signals_2026-12-31.csv
-Checking news for 7 stocks...
-[paper] SKIP EICHERMOT.NS — ₹8,486 > slice ₹3,500
-[paper] SKIP BAJAJ-AUTO.NS — ₹10,840 > slice ₹3,500
+[report] CSV exported → output/signals_2027-01-01.csv
+Checking news for 6 stocks...
+[paper] SKIP BAJAJ-AUTO.NS — ₹10,845 > slice ₹7,000
 [gsheets] Synced to https://docs.google.com/spreadsheets/d/1SdSWMOdyG-hSD940ZYLTk-fb5IsVGAIvodWgVIku5Dg
 Google Sheet updated: 
 https://docs.google.com/spreadsheets/d/1SdSWMOdyG-hSD940ZYLTk-fb5IsVGAIvodWgVIku
